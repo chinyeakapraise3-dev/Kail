@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GhoskoXchange — Home</title>
+  <meta name="description" content="GhoskoXchange Store — premium raw materials for paint production." />
+  <link rel="stylesheet" href="style.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1104400686098604" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><a href="index.html">GhoskoXchange</a></div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button id="cartIcon" class="cart-btn" aria-label="Open cart">🛒<span id="cartCount" class="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Premium Raw Materials for Paint Production</h1>
+      <p class="lead">Quality pigments, binders, solvents, and additives for manufacturers and artisans.</p>
+      <p><a class="btn primary" href="products.html">Browse Products</a></p>
+    </section>
+
+    <section class="section">
+      <h2>Featured Products</h2>
+      <div class="grid cols-3">
+        
+    <article class="card">
+      <img src="img/placeholder.png" alt="Titanium Dioxide (Rutile)" />
+      <h3>Titanium Dioxide (Rutile)</h3>
+      <p class="meta">Premium whiteness & opacity for brilliant paint coverage.</p>
+      <p class="price">₦45,000</p>
+      <button class="addBtn small" data-name="Titanium Dioxide (Rutile)" data-desc="Premium whiteness & opacity for brilliant paint coverage." data-price="₦45,000">Add to cart</button>
+    </article>
+    <article class="card">
+      <img src="img/placeholder.png" alt="Zinc Oxide" />
+      <h3>Zinc Oxide</h3>
+      <p class="meta">Used for opacity and mildew resistance in coatings.</p>
+      <p class="price">₦32,000</p>
+      <button class="addBtn small" data-name="Zinc Oxide" data-desc="Used for opacity and mildew resistance in coatings." data-price="₦32,000">Add to cart</button>
+    </article>
+    <article class="card">
+      <img src="img/placeholder.png" alt="Iron Oxide Pigment (Red)" />
+      <h3>Iron Oxide Pigment (Red)</h3>
+      <p class="meta">Stable, UV-resistant coloring pigment for lasting paints.</p>
+      <p class="price">₦18,000</p>
+      <button class="addBtn small" data-name="Iron Oxide Pigment (Red)" data-desc="Stable, UV-resistant coloring pigment for lasting paints." data-price="₦18,000">Add to cart</button>
+    </article>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cartPanel" class="cart-panel" aria-hidden="true">
+    <header class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="cartCloseTop" class="icon-btn" aria-label="Close cart">✕</button>
+    </header>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">₦0</strong></div>
+      <div class="cart-actions">
+        <button id="purchaseBtn" class="btn purchase">Purchase</button>
+        <button id="closeCart" class="btn ghost">Close</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer"><div class="container"></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

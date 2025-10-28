@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1104400686098604" crossorigin="anonymous">
+    
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GhoskoXchange — Products</title>
+  <meta name="description" content="Products — pigments, binders, solvents and additives for paint production." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><a href="index.html">GhoskoXchange</a></div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link active">Products</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button id="cartIcon" class="cart-btn" aria-label="Open cart">🛒<span id="cartCount" class="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Products — Raw Materials (₦)</h1>
+      <div id="productGrid" class="grid cols-3"></div>
+    </section>
+  </main>
+
+  <aside id="cartPanel" class="cart-panel" aria-hidden="true">
+    <header class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="cartCloseTop" class="icon-btn" aria-label="Close cart">✕</button>
+    </header>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">₦0</strong></div>
+      <div class="cart-actions">
+        <button id="purchaseBtn" class="btn purchase">Purchase</button>
+        <button id="closeCart" class="btn ghost">Close</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer"><div class="container"></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Titanium Dioxide (Rutile)",
+    "desc": "Premium whiteness & opacity for brilliant paint coverage.",
+    "price": "₦45,000",
+    "img": "img/images (31).jpeg"
+  },
+  {
+    "name": "Zinc Oxide",
+    "desc": "Used for opacity and mildew resistance in coatings.",
+    "price": "₦32,000",
+    "img": "images (25).jpeg"
+  },
+  {
+    "name": "Iron Oxide Pigment (Red)",
+    "desc": "Stable, UV-resistant coloring pigment for lasting paints.",
+    "price": "₦18,000",
+    "img": "images (24).jpeg"
+  },
+  {
+    "name": "Acrylic Resin Binder",
+    "desc": "Ensures excellent adhesion and durability for all paint types.",
+    "price": "₦38,000",
+    "img": "images (19).jpeg"
+  },
+  {
+    "name": "Epoxy Resin Binder",
+    "desc": "Industrial-grade binder for high-performance coatings.",
+    "price": "₦55,000",
+    "img": "images (20).jpeg"
+  },
+  {
+    "name": "Coalescing Solvent",
+    "desc": "Improves paint film formation and smooth flow.",
+    "price": "₦10,500",
+    "img": "images (30).jpeg"
+  },
+  {
+    "name": "Anti-Foam Additive",
+    "desc": "Eliminates air bubbles and prevents surface defects.",
+    "price": "₦3,200",
+    "img": "industrial-packaging-zjup-iron-oxide-yellow-pigment-kg-sack-used-as-colorant-construction-paints-coatings-cement-mortars-399438054.jpg"
+  },
+  {
+    "name": "Dispersant Additive",
+    "desc": "Enhances pigment dispersion and stability in the mix.",
+    "price": "₦22,000",
+    "img": "lima-peru-april-zjup-iron-oxide-green-pigment-industrial-bag-kg-industrial-packaging-zjup-iron-oxide-green-pigment-kg-sack-399438059.jpg"
+  },
+  {
+    "name": "Kronos",
+    "desc": "titanium dioxide",
+    "price": "₦40,000",
+    "img":"images (32).jpeg"
+  }
+]
